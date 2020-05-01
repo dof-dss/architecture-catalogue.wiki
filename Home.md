@@ -6,10 +6,10 @@ Version 0.2-beta is in testing on our staging platform. https://architecture-cat
 
 ## Product roadmap
 
-| Release | Target release date | Actual release date |
-| ------- | ------------------- | ------------------- |
-| [0.3-beta](https://github.com/dof-dss/architecture-catalogue/milestone/1) | 5th May 2020 | |
-| [0.4-beta](https://github.com/dof-dss/architecture-catalogue/milestone/2) | 11th May 2020 | |
+| Release | Description | Target release date | Actual release date |
+| ------- | ----------- | ------------------- | ------------------- |
+| [0.3-beta](https://github.com/dof-dss/architecture-catalogue/milestone/1) | Minor feature and bug release | 5th May 2020 | |
+| [0.4-beta](https://github.com/dof-dss/architecture-catalogue/milestone/2) | Minor feature and bug release | 11th May 2020 | |
 
 
 
