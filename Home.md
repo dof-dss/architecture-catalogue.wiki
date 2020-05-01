@@ -21,3 +21,4 @@ End user documentation is produced using a static site builder and the current d
 
 ### Technical documentation
 
+Basic technical information can be found in the project [README](https://github.com/dof-dss/architecture-catalogue).
