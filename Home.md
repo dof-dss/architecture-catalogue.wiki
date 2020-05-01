@@ -1,4 +1,4 @@
-# NICS Enterprise Architecture Wiki
+# NICS Enterprise Architecture Catalogue Wiki
 
 ## Current status
 
