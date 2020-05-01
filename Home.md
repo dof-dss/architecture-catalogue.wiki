@@ -6,7 +6,7 @@ Version 0.2-beta is in testing on our staging platform. https://architecture-cat
 
 ## Product roadmap
 
-| Version | Target release date | Actual release date |
+| Release | Target release date | Actual release date |
 | ------- | ------------------- | ------------------- |
 | [0.3-beta](https://github.com/dof-dss/architecture-catalogue/milestone/1) | 5th May 2020 | |
 | [0.4-beta](https://github.com/dof-dss/architecture-catalogue/milestone/2) | 11th May 2020 | |
