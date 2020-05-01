@@ -6,4 +6,18 @@ Version 0.2-beta is in testing on our staging platform. https://architecture-cat
 
 ## Product roadmap
 
+| Version | Release date |
+| ------- | ------------ |
+| 0.3-beta | 5th May 2020 |
+| 0.4-beta | 11th May 2020 |
+
+
+
 ## Product documentation
+
+### User documentation
+
+End user documentation is produced using a static site builder and the current draft content can be found at: https://product-page-architecture-catalogue.london.cloudapps.digital. 
+
+### Technical documentation
+
