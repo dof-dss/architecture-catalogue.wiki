@@ -11,7 +11,7 @@ Version 0.2-beta is in testing on our staging platform. https://architecture-cat
 | [0.3-beta](https://github.com/dof-dss/architecture-catalogue/milestone/1) | Minor feature and bug release |
 | [0.4-beta](https://github.com/dof-dss/architecture-catalogue/milestone/2) | Minor feature and bug release |
 | [0.5-beta](https://github.com/dof-dss/architecture-catalogue/milestone/3) | Minor feature and bug release |
-| [0.5-beta](https://github.com/dof-dss/architecture-catalogue/milestone/4) | First production release |
+| [1.0](https://github.com/dof-dss/architecture-catalogue/milestone/4) | First production release |
 
 
 
